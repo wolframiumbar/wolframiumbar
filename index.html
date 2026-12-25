@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тестировщик игр: портфолио</title>
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Neucha&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17151c;--paper:#fbfaff;--violet:#6a4bc4;--lilac:#e7e0fb}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:17px/1.6 Nunito,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:Neucha,cursive;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.6rem,8vw,4.5rem)}h2{font-size:2.4rem;margin-bottom:20px}h3{font-size:1.5rem}
+a{color:var(--violet)}
+nav{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:3px solid var(--ink);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px;padding:12px}
+nav a{color:var(--ink);text-decoration:none;font-weight:700}nav a:hover{color:var(--violet)}
+section,footer .wrap{max-width:960px;margin:auto;padding:56px 20px}
+.hero,.about{display:grid;grid-template-columns:1fr 280px;gap:32px;align-items:center}
+.frame{width:100%;max-width:280px;aspect-ratio:1;object-fit:cover;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--violet)}
+.logo{width:150px;height:150px;border-radius:50%;margin-bottom:12px}
+.btn{display:inline-block;margin-top:20px;background:var(--ink);color:#fff;border:0;padding:12px 24px;font:700 1rem Nunito,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--violet)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+figure{border:3px solid var(--ink);background:#fff}
+figure svg{display:block;width:100%;height:auto;background:var(--lilac);fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+figcaption{padding:12px 16px;border-top:3px solid var(--ink)}
+form{display:grid;gap:14px;max-width:520px}
+label{display:grid;gap:4px;font-weight:700}
+input,textarea{font:inherit;padding:10px;border:2px solid var(--ink);width:100%}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+#status{min-height:1.6em;font-weight:700}
+footer{background:var(--ink);color:#fff;text-align:center}
+footer a{color:#cbbcff}
+.social{display:flex;gap:20px;justify-content:center;margin:16px}
+.social svg{width:36px;height:36px;fill:currentColor}
+@media(max-width:640px){.hero,.about{grid-template-columns:1fr}.grid{grid-template-columns:1fr}section{padding:40px 16px}}
+</style>
+</head>
+<body>
+<nav><a href="#home">Главная</a><a href="#about">Обо мне</a><a href="#portfolio">Портфолио</a><a href="#contacts">Контакты</a></nav>
+
+<section id="home" class="hero">
+  <div>
+    <img class="logo" src="logo.png" alt="Мой логотип" onerror="this.remove()">
+    <h1>Тестировщик игр</h1>
+    <p>Нахожу баги раньше, чем их найдут игроки: проваливаюсь сквозь стены, спорю с боссами и записываю, как это повторить.</p>
+    <a class="btn" href="#portfolio">Посмотреть работы</a>
+  </div>
+  <img class="frame" src="photo.jpg" alt="Моё фото" onerror="this.alt='Здесь будет фото (photo.jpg)'">
+</section>
+
+<section id="about">
+  <h2>Обо мне</h2>
+  <p>Я тестирую игры и помогаю сделать их удобными и стабильными. Проверяю управление, интерфейс, сохранения, баланс и производительность. Составляю чек-листы и тест-кейсы, а найденные ошибки оформляю в понятные баг-репорты: шаги воспроизведения, ожидаемый и фактический результат, скриншоты или видео. Мне интересны инди-проекты, где важны атмосфера, сюжет и внимание к мелочам.</p>
+</section>
+
+<section id="portfolio">
+  <h2>Портфолио</h2>
+  <div class="grid">
+    <figure><svg viewBox="0 0 320 180" role="img" aria-label="Геймпад"><path d="M100 55h120c35 0 55 90 25 90-20 0-30-30-45-30h-80c-15 0-25 30-45 30-30 0-10-90 25-90zM105 75v30M90 90h30"/><circle cx="205" cy="80" r="7"/><circle cx="228" cy="97" r="7"/></svg><figcaption><h3>Feaw attack</h3>Тестирование игры.</figcaption></figure>
+    <figure><svg viewBox="0 0 320 180" role="img" aria-label="Жук"><ellipse cx="160" cy="100" rx="38" ry="50"/><circle cx="160" cy="40" r="17"/><path d="M160 60v90M145 27l-15-15M175 27l15-15M123 80 90 65M122 105H85M128 130l-33 22M197 80l33-15M198 105h37M192 130l33 22"/></svg><figcaption><h3>Isaac mafia</h3>Тестирование игры.</figcaption></figure>
+    <figure><svg viewBox="0 0 320 180" role="img" aria-label="Чек-лист"><path d="M95 20h130v145H95zM135 12h50v18h-50zM112 60l8 8 14-16M150 62h55M112 98l8 8 14-16M150 100h55M115 130l18 18M133 130l-18 18M150 140h55"/></svg><figcaption><h3>Silenced</h3>Тестирование игры.</figcaption></figure>
+    <figure><svg viewBox="0 0 320 180" role="img" aria-label="Монитор с графиком"><path d="M60 20h200v120H60zM135 165h50M160 140v25M85 110l35-30 30 18 35-50 50 25"/></svg><figcaption><h3>Hello neighbour 2</h3>Тестирование игры.</figcaption></figure>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Контакты</h2>
+  <form id="form">
+    <label>Имя<input name="name" autocomplete="name" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Сообщение<textarea name="message" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Отправить письмо</button>
+    <p id="status" aria-live="polite"></p>
+  </form>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><a href="tel:+79939804204">+7 993 980-42-04</a><br><a href="mailto:csindustriaidiota@yandex.ru">csindustriaidiota@yandex.ru</a></p>
+    <div class="social">
+      <a href="https://vk.ru/pastukhov2003" target="_blank" rel="noopener" aria-label="ВКонтакте"><svg viewBox="0 0 36 36"><rect width="36" height="36" rx="8"/><text x="18" y="24" text-anchor="middle" font-size="16" font-weight="700" fill="#17151c">VK</text></svg></a>
+      <a href="https://t.me/Csindustor" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 36 36"><rect width="36" height="36" rx="8"/><path d="M7 17 29 8l-4 20-7-5-4 4v-7z" fill="#17151c"/></svg></a>
+    </div>
+    <p>© 2026 Тестировщик игр. Сайт создан в 2026 году.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, status = document.getElementById('status');
+  const email = f.elements.email.value.trim();
+  if (!email.includes('@')) { status.textContent = 'Введите email со знаком @'; return; }
+  const body = `${f.elements.message.value}\n\n${f.elements.name.value}, ${email}`;
+  location.href = `mailto:csindustriaidiota@yandex.ru?subject=${encodeURIComponent('Сообщение с сайта')}&body=${encodeURIComponent(body)}`;
+  status.textContent = 'Открываем почтовую программу. Отправьте письмо в ней.';
+});
+</script>
+</body>
+</html>
